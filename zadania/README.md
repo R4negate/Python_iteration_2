@@ -16,3 +16,7 @@ Zadania 01 i 02 to osobne projekty z plikami. W zadaniach 03-09 rozwijasz jeden 
 9. [Rozbuduj pipeline o odporne pobieranie z NASA](09_pipeline_retry.md)
 10. [Zbuduj pipeline CSV bez wczytywania wszystkiego naraz](10_pipeline_csv_strumieniowy.md)
 
+## Podsumowanie iteracji 1 i 2
+
+[Rozliczenie zamowien: listy slownikow, obiekty, testy i Docker](../zadania_podsumowujace/01_zadanie.md). Cala aplikacja w jednym app.py, 22 rekordy wejsciowe, wiele funkcji, raport dict, konfiguracja .env, pytest, Ruff i uruchomienie kontenera.
+
